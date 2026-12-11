@@ -1,0 +1,9 @@
+{
+    "name": "leigh-osu/osu_panorama",
+    "description": "Rangeland Workgroup Panoramas site styling on top of the Manzanita theme.",
+    "type": "drupal-custom-module",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "drupal/core": "^10 || ^11"
+    }
+}

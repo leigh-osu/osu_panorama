@@ -1,0 +1,8 @@
+name: 'OSU Panorama'
+type: module
+description: 'Rangeland Workgroup Panoramas site styling on top of the Manzanita theme.'
+package: OSU
+core_version_requirement: ^10 || ^11
+version: '1.0.0'
+dependencies:
+  - drupal:node

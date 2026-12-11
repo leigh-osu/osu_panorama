@@ -1,0 +1,17 @@
+<?php
+
+/**
+ * @file
+ * Rangeland Workgroup Panoramas site behaviour.
+ */
+
+/**
+ * Implements hook_page_attachments().
+ *
+ * Site-specific CSS for the public theme; admin pages (claro) are left alone.
+ */
+function osu_panorama_page_attachments(array &$attachments) {
+  if (\Drupal::theme()->getActiveTheme()->getName() === 'manzanita') {
+    $attachments['#attached']['library'][] = 'osu_panorama/site';
+  }
+}
